@@ -36,3 +36,9 @@
 - Check that the treasury can call `withdrawAll` for stray ETH.
 - Publish the ABI and bytecode from the same compiler version.
 - Record the deployed address and compiler settings in the release notes.
+
+## Known limits
+
+- Contract recipients need enough gas to accept ETH.
+- Very large batches can exceed the block gas limit.
+- Duplicate recipients each receive a separate transfer.
